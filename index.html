@@ -485,7 +485,7 @@
       text-transform: uppercase;
       color: #f1f5f9;
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
     }
 
@@ -677,7 +677,7 @@
         <article class="photo-card" data-tilt>
           <img
             src="photo1.jpg"
-            alt="Кадр 01"
+            alt="001"
             onerror="this.closest('.photo-card').classList.add('broken')"
           />
           <div class="photo-fallback">
@@ -685,7 +685,6 @@
             <span>Положи файл рядом с index.html</span>
           </div>
           <div class="photo-caption">
-            <span>Кадр 01</span>
             <span>001</span>
           </div>
         </article>
@@ -693,7 +692,7 @@
         <article class="photo-card" data-tilt>
           <img
             src="photo2.jpg"
-            alt="Кадр 02"
+            alt="002"
             onerror="this.closest('.photo-card').classList.add('broken')"
           />
           <div class="photo-fallback">
@@ -701,7 +700,6 @@
             <span>Положи файл рядом с index.html</span>
           </div>
           <div class="photo-caption">
-            <span>Кадр 02</span>
             <span>002</span>
           </div>
         </article>
@@ -709,7 +707,7 @@
         <article class="photo-card" data-tilt>
           <img
             src="photo3.jpg"
-            alt="Кадр 03"
+            alt="003"
             onerror="this.closest('.photo-card').classList.add('broken')"
           />
           <div class="photo-fallback">
@@ -717,7 +715,6 @@
             <span>Положи файл рядом с index.html</span>
           </div>
           <div class="photo-caption">
-            <span>Кадр 03</span>
             <span>003</span>
           </div>
         </article>
@@ -842,7 +839,6 @@
       sctx.fillStyle = warp > 1.8 ? 'rgba(3, 5, 13, 0.24)' : 'rgba(3, 5, 13, 0.92)';
       sctx.fillRect(0, 0, W, H);
 
-      // Мягкие аврора-туманности
       const driftX = Math.sin(time * 0.00025) * 45;
       const driftY = Math.cos(time * 0.0002) * 32;
 
@@ -903,7 +899,6 @@
         sctx.fill();
       }
 
-      // Лёгкий шлейф курсора
       for (let i = sparkles.length - 1; i >= 0; i--) {
         const sp = sparkles[i];
         sp.x += sp.vx;
@@ -921,7 +916,6 @@
       }
       sctx.globalAlpha = 1;
 
-      // Метеоры
       for (let i = meteors.length - 1; i >= 0; i--) {
         const m = meteors[i];
         m.x += m.vx;
@@ -943,7 +937,6 @@
         sctx.stroke();
       }
 
-      // Звёздный салют
       for (let i = bursts.length - 1; i >= 0; i--) {
         const b = bursts[i];
         b.x += b.vx;
